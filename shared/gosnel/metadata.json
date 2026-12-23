@@ -1,6 +1,0 @@
-{
-  "name": "GoSnel",
-  "description": "Redesigned landing page and interactive preview for GoSnel — hyper-local delivery, everyday services, and neighbor marketplace for residential buildings.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
